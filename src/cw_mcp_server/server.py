@@ -478,6 +478,10 @@ async def correlate_logs(
     pass
 
 
+def main():
+    """Entry point for the MCP server."""
+    mcp.run()
+
 if __name__ == "__main__":
     # Run the MCP server
-    mcp.run()
+    main()
